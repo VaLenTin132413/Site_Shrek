@@ -1,0 +1,52 @@
+img{width: 200px;height: 200px;}
+.image{display: flex;justify-content: center;justify-content: space-around;}
+.img{display: flex; justify-content: center;justify-content: space-around;}
+*{background-color: blanchedalmond;}
+body {
+    background-color: white;
+    color: black;
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.tabs {
+    display: flex;
+    gap: 10px;
+}
+
+.tab {
+    padding: 15px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.tab:hover {
+    background-color: darkgreen;
+}
+
+.contenu {
+    display: none;
+}
+
+.contenu.actif {
+    display: block;
+    animation: apparition 0.5s ease;
+}
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
